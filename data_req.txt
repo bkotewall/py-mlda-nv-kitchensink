@@ -1,0 +1,6 @@
+polars[gpu]
+pandas[performance,excel,plot,output-formatting,computation,html]
+scipy
+matplotlib
+scikit-learn
+
